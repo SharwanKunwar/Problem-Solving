@@ -42,5 +42,10 @@ public class Main {
         Problem08 p8 = new Problem08();
         p8.splitTeams();
         System.out.println("--------------------------------------------------------------------");
+
+        System.out.println("----------------------------------------------------- Problem 09 ---");
+        Problem09 p9 = new Problem09();
+        p9.finalBill();
+        System.out.println("--------------------------------------------------------------------");
     }
 }
