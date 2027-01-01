@@ -23,9 +23,20 @@ public class Main {
         System.out.println("--------------------------------------------------------------------");
 
         System.out.println("----------------------------------------------------- Problem 05 ---");
-        Problem05 p5 = new Problem05();
-        p5.takeInput();
-        p5.canPark();
+//        Problem05 p5 = new Problem05();
+//        p5.takeInput();
+//        p5.canPark();
+        System.out.println("--------------------------------------------------------------------");
+
+        System.out.println("----------------------------------------------------- Problem 06 ---");
+        Problem06 p6 = new Problem06();
+        p6.highestBidder();
+        System.out.println("--------------------------------------------------------------------");
+
+        System.out.println("----------------------------------------------------- Problem 07 ---");
+        Problem07 p7 = new Problem07();
+        p7.mirrorCode();
+
         System.out.println("--------------------------------------------------------------------");
     }
 }
