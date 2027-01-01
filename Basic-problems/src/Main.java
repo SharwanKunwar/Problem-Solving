@@ -5,5 +5,16 @@ public class Main {
         Problem01 p1 = new Problem01();
         p1.display();
         System.out.println("--------------------------------------------------------------------");
+
+        System.out.println("----------------------------------------------------- Problem 02 ---");
+        Problem02 p2 = new Problem02();
+        p2.before_swap();
+        p2.after_swap();
+        System.out.println("--------------------------------------------------------------------");
+
+        System.out.println("----------------------------------------------------- Problem 03 ---");
+        Problem03 p3 = new Problem03();
+        p3.celsiusToFahrenheit();
+        System.out.println("--------------------------------------------------------------------");
     }
 }
