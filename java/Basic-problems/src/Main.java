@@ -36,7 +36,11 @@ public class Main {
         System.out.println("----------------------------------------------------- Problem 07 ---");
         Problem07 p7 = new Problem07();
         p7.mirrorCode();
+        System.out.println("--------------------------------------------------------------------");
 
+        System.out.println("----------------------------------------------------- Problem 08 ---");
+        Problem08 p8 = new Problem08();
+        p8.splitTeams();
         System.out.println("--------------------------------------------------------------------");
     }
 }
