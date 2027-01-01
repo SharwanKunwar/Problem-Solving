@@ -21,5 +21,11 @@ public class Main {
         Problem04 p4 = new Problem04();
         p4.swapSeats();
         System.out.println("--------------------------------------------------------------------");
+
+        System.out.println("----------------------------------------------------- Problem 05 ---");
+        Problem05 p5 = new Problem05();
+        p5.takeInput();
+        p5.canPark();
+        System.out.println("--------------------------------------------------------------------");
     }
 }
