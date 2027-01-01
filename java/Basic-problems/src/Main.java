@@ -16,5 +16,10 @@ public class Main {
         Problem03 p3 = new Problem03();
         p3.celsiusToFahrenheit();
         System.out.println("--------------------------------------------------------------------");
+
+        System.out.println("----------------------------------------------------- Problem 04 ---");
+        Problem04 p4 = new Problem04();
+        p4.swapSeats();
+        System.out.println("--------------------------------------------------------------------");
     }
 }
