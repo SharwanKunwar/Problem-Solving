@@ -47,5 +47,10 @@ public class Main {
         Problem09 p9 = new Problem09();
         p9.finalBill();
         System.out.println("--------------------------------------------------------------------");
+
+        System.out.println("----------------------------------------------------- Problem 10 ---");
+        Problem10 p10 = new Problem10();
+        p10.calculateElectricityBill();
+        System.out.println("--------------------------------------------------------------------");
     }
 }

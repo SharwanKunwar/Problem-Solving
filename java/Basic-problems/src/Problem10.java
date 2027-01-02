@@ -8,4 +8,22 @@
 
 public class Problem10
 {
+    int unit = 150;
+    char seniorCitizen = 'y';
+    double totalBill;
+
+
+    void calculateElectricityBill(){
+
+        if(unit <= 100 ){
+            totalBill = (unit*8);
+        } else {
+            totalBill = (100*8)+(unit-100)*10;
+        }
+
+        if(seniorCitizen == 'y' || seniorCitizen == 'Y'){
+            totalBill -= totalBill*0.05;
+        }
+        System.out.println("Total Cost: " + totalBill);
+    }
 }
