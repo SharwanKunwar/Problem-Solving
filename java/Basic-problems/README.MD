@@ -67,3 +67,40 @@ Hari, To pay: Rs. 900.0
 4. Non-member with total of 2000 or more: 5% off.
 5. Below Rs. 500 after discount: add Rs. 100 delivery.
 ```
+
+```
+10. Electricity bill ⚡
+    Input: units (int), senior citizen y/n (char)
+    Rules: the first 100 units cost Rs. 8 each, and units above 100 cost Rs. 10 each. Senior citizens get 5% off.
+    Test: 150, n → 1300.0 and 150, y → 1235.0
+```
+
+```
+11. Movie ticket 🎬
+    Input: age (int), number of tickets (int), student y/n (char)
+    Rules: a ticket costs Rs. 300, and all tickets use the same age. Under 12, or 60 and above, pays half. Otherwise, students get 20% off.
+    Test: 10, 3, n → 450.0 and 20, 2, y → 480.0
+```
+
+```
+12. ATM withdrawal 🏧
+    Input: balance (double), amount (int)
+    Rules: the amount must be a multiple of 500, and at least Rs. 500 must stay in the account.
+    Test: 5000, 2000 → 3000.0, 5000, 4800 → Invalid amount, 5000, 5000 → Insufficient balance
+```
+
+```
+13. Exam result 📝
+    Input: marks in three subjects (int), each from 0 to 100
+    Rules: any mark below 40 means Fail. Otherwise, an average of 80 or more is Distinction, 60 or more is First Division, and anything lower is Pass.
+    Test: 85, 90, 80 → Distinction and 90, 35, 80 → Fail
+
+```
+
+
+```
+14. Taxi fare 🚕
+    Input: distance in km (double), night ride y/n (char)
+    Rules: the first 2 km cost Rs. 100 in total, then each extra km costs Rs. 50. Night rides cost 20% more.
+    Test: 5, n → 250.0 and 5, y → 300.0
+```
