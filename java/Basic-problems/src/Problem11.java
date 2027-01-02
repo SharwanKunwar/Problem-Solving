@@ -9,5 +9,21 @@
 
 public class Problem11
 {
+    int age = 10;
+    int numberOfTickets = 3;
+    char student = 'y';
 
+    void finalCost()
+    {
+        double totalCost = numberOfTickets*300;
+
+        if(age <= 0 || numberOfTickets <= 0) return;
+
+        if(age < 12 || age >= 60){
+            totalCost = totalCost/2;
+        }else if(student == 'y' || student == 'Y'){
+            totalCost -= totalCost*0.20;
+        }
+        System.out.println("Total Cost: "+totalCost);
+    }
 }
