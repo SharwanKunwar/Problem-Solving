@@ -57,5 +57,10 @@ public class Main {
         Problem11 p11 = new Problem11();
         p11.finalCost();
         System.out.println("--------------------------------------------------------------------");
+
+        System.out.println("----------------------------------------------------- Problem 12 ---");
+        Problem12 p12 = new Problem12();
+        p12.withdrawal();
+        System.out.println("--------------------------------------------------------------------");
     }
 }
